@@ -27,10 +27,10 @@ export const LEGAL = [
     }
   },
   {
-    h: { zh: '版权', en: 'Copyright' },
+    h: { zh: '版权与许可', en: 'License' },
     b: {
-      zh: '© 2026 陈婉莹。保留所有权利。游戏代码与原创美术归作者所有，未经许可不得用于商业用途。',
-      en: '© 2026 Chen Wanying. All rights reserved. Code and original artwork belong to the author; commercial use requires permission.'
+      zh: '© 2026 陈婉莹。本作以 MIT 许可证开源：代码可自由使用、修改与分发（含商业用途），保留版权声明即可。',
+      en: '© 2026 Chen Wanying. Released under the MIT licence: use, modify and redistribute freely, including commercially, as long as this notice is kept.'
     }
   },
   {
