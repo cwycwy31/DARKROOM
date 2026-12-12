@@ -1,0 +1,132 @@
+[
+  {
+    "id": "cat",
+    "name": "猫 CAT",
+    "type": "照片",
+    "label": "CAT",
+    "answer": "A cat",
+    "category": "animals",
+    "difficulty": 1,
+    "lore": "档案号 NO.011 · ROLL 07。一只蹲在灰背板前的家猫，侧脸被安全灯压出一道暖边。它盯着快门，像在等第二声咔嗒。"
+  },
+  {
+    "id": "octopus",
+    "name": "章鱼 OCTOPUS",
+    "type": "照片",
+    "label": "OCTOPUS",
+    "answer": "An octopus",
+    "category": "animals",
+    "difficulty": 2,
+    "lore": "档案号 NO.014 · ROLL 07。标本缸里的小章鱼，腕足摊开成一朵花。显影到三成时最容易误认成蜘蛛。"
+  },
+  {
+    "id": "fox",
+    "name": "狐 FOX",
+    "type": "照片",
+    "label": "FOX",
+    "answer": "A fox",
+    "category": "animals",
+    "difficulty": 2,
+    "lore": "档案号 NO.017 · ROLL 07。坐姿的赤狐，大尾巴占了画面右侧三分之一。轮廓很尖，是这张片子最先显出来的部分。"
+  },
+  {
+    "id": "owl",
+    "name": "鸮 OWL",
+    "type": "照片",
+    "label": "OWL",
+    "answer": "An owl",
+    "category": "animals",
+    "difficulty": 3,
+    "lore": "档案号 NO.019 · ROLL 07。一只小鸮蹲在平石上，两只眼睛是两个正圆。显影到两成时最容易被读成猫——它们在这卷胶片上一直是邻居。"
+  },
+  {
+    "id": "mushroom",
+    "name": "菌 MUSHROOM",
+    "type": "照片",
+    "label": "MUSHROOM",
+    "answer": "A mushroom",
+    "category": "plants",
+    "difficulty": 1,
+    "lore": "档案号 NO.021 · ROLL 07。伞盖上有三块缺角斑点，菌褶密。压在灰卡上拍的，菌柄投下一条短影。"
+  },
+  {
+    "id": "fern",
+    "name": "蕨 FERN",
+    "type": "照片",
+    "label": "FERN",
+    "answer": "A fern",
+    "category": "plants",
+    "difficulty": 3,
+    "lore": "档案号 NO.023 · ROLL 07。一片单叶蕨，九对羽片。显影少的时候像梳子，也可能是羽毛——所以它总在低显影区骗人。"
+  },
+  {
+    "id": "cactus",
+    "name": "仙人掌 CACTUS",
+    "type": "照片",
+    "label": "CACTUS",
+    "answer": "A cactus",
+    "category": "plants",
+    "difficulty": 2,
+    "lore": "档案号 NO.026 · ROLL 07。两臂上举的柱状仙人掌，棱线上有一道高频光，顶头开的是一朵五瓣花。"
+  },
+  {
+    "id": "pinecone",
+    "name": "松果 PINE CONE",
+    "type": "照片",
+    "label": "PINE CONE",
+    "answer": "A pine cone",
+    "category": "plants",
+    "difficulty": 3,
+    "lore": "档案号 NO.028 · ROLL 07。立着的松果，鳞片排成一圈圈斜纹。低显影时它是整卷里最难认的一张——只有一根竖着的毛刺。"
+  },
+  {
+    "id": "watch",
+    "name": "怀表 WATCH",
+    "type": "照片",
+    "label": "WATCH",
+    "answer": "A pocket watch",
+    "category": "objects",
+    "difficulty": 2,
+    "lore": "档案号 NO.031 · ROLL 07。表停在十点十分，链子摊成一道 S。金属弧形高光是这张唯一的亮部。"
+  },
+  {
+    "id": "camera",
+    "name": "相机 CAMERA",
+    "type": "照片",
+    "label": "CAMERA",
+    "answer": "A camera",
+    "category": "objects",
+    "difficulty": 1,
+    "lore": "档案号 NO.033 · ROLL 07。旁轴机身，皮革段有细点阵。拍这张照片用的就是它——所以它是自画像。"
+  },
+  {
+    "id": "key",
+    "name": "钥匙 KEY",
+    "type": "照片",
+    "label": "KEY",
+    "answer": "A key",
+    "category": "objects",
+    "difficulty": 1,
+    "lore": "档案号 NO.035 · ROLL 07。黄铜长柄钥匙，齿向朝下。显影一成时只剩一个圆环，谁都会猜成戒指。"
+  },
+  {
+    "id": "teapot",
+    "name": "茶壶 TEAPOT",
+    "type": "照片",
+    "label": "TEAPOT",
+    "answer": "A teapot",
+    "category": "objects",
+    "difficulty": 2,
+    "lore": "档案号 NO.038 · ROLL 07。搪瓷小壶，壶盖上的钮是最亮的一点。壶身受光偏左，说明安全灯在左上。"
+  },
+  {
+    "id": "compass",
+    "name": "罗盘 COMPASS",
+    "type": "照片",
+    "label": "COMPASS",
+    "answer": "A compass",
+    "category": "objects",
+    "difficulty": 3,
+    "lore": "档案号 NO.040 · ROLL 07。十六向刻度的航海罗盘，玫瑰是四片深色菱形。和怀表长得太像，是这道题的老陷阱。"
+  }
+]

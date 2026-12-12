@@ -1,0 +1,11 @@
+# 发布系统缓存（每次发版的完整快照），不属于源码
+.game/
+
+# 临时文件
+_devserver.py
+_*.py
+_*.js
+_pack/
+*.log
+.DS_Store
+Thumbs.db

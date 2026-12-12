@@ -1,0 +1,22 @@
+[
+  {
+    "id": "hint_evict",
+    "name": "排除一项 EVICT",
+    "type": "显影道具",
+    "scoreFactor": 0.55,
+    "seconds": 0,
+    "perShot": 1,
+    "status": "已设计，未接线",
+    "lore": "暗房里最贵的一句话是别人替你排除。划掉一个错项，这张片子最多只能拿到 55% 的分。"
+  },
+  {
+    "id": "hint_flood",
+    "name": "强制显影 FLOOD",
+    "type": "显影道具",
+    "scoreFactor": 0.5,
+    "seconds": 0,
+    "perShot": 1,
+    "status": "已设计，未接线",
+    "lore": "把整盘显影液泼上去。自动显影到 55%，你好歹能认出它——代价是潜在分已经掉了一半，而且不可撤销。"
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "viewport": { "w": 1080, "h": 1920 },
+  "id": "g_09c8d80a",
+  "title": "显影 Darkroom",
+  "pitch": "在红光暗房里把一张全黑照片擦出真相：显影得越少还能认出答案，得分就越高。",
+  "elementTypes": [
+    "照片",
+    "显影道具"
+  ],
+  "artStyle": "custom:暗房红光档案照 —— 暗红底 #100504、象牙白卡纸、黑白照片经 soft-light 红光染色、胶片颗粒与暗角、安全灯呼吸光晕",
+  "pillars": [
+    "省即是分：显影多少由玩家自己定刻度，不是系统规定",
+    "每一眼都是档案：所有照片像同一批胶片拍的",
+    "零学习成本：十秒内不解释也会玩"
+  ],
+  "autoConfirm": true,
+  "params": [
+    {
+      "key": "shotSeconds",
+      "label": "每张限时",
+      "min": 8,
+      "max": 60,
+      "step": 1,
+      "value": 18,
+      "unit": "s"
+    },
+    {
+      "key": "basePoints",
+      "label": "全看清时的分",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "value": 0
+    },
+    {
+      "key": "bonusPoints",
+      "label": "零显影的额外分",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "value": 88
+    },
+    {
+      "key": "curve",
+      "label": "扣分陡度（越大扣越狠）",
+      "min": 0.8,
+      "max": 4,
+      "step": 0.1,
+      "value": 2
+    },
+    {
+      "key": "streakStep",
+      "label": "每连对一题倍率 +",
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "value": 0.25
+    },
+    {
+      "key": "streakCap",
+      "label": "倍率上限",
+      "min": 1,
+      "max": 6,
+      "step": 0.5,
+      "value": 3
+    },
+    {
+      "key": "brushSize",
+      "label": "显影笔刷大小",
+      "min": 0.012,
+      "max": 0.10,
+      "step": 0.002,
+      "value": 0.032
+    }
+  ],
+  "palette": [
+    "#100504",
+    "#DC2A14",
+    "#FF6C38",
+    "#FFB080",
+    "#E6DBC6",
+    "#D0C3AA",
+    "#B8A88E",
+    "#C2B8AB",
+    "#8B8278",
+    "#544D45",
+    "#443E37",
+    "#2C2723",
+    "#1B1714",
+    "#FFF4E4",
+    "#FFB08A",
+    "#7A6E60"
+  ],
+  "createdAt": "2026-12-11T13:45:20.641Z"
+}
